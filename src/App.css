@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0D1117;
+  --bg2: #161B22;
+  --bg3: #1C2128;
+  --gold: #FF8C00;
+  --gold2: #FFA500;
+  --text: #F0F6FC;
+  --text2: #8B949E;
+  --border: #30363D;
+  --green: #2EA043;
+  --purple: #7C3AED;
+  --red: #F85149;
+  --radius: 14px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.4);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.app-shell {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--bg);
+  position: relative;
+}
+
+h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; }
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s;
+}
+
+input {
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #000;
+  font-weight: 600;
+  border-radius: var(--radius);
+  padding: 14px 24px;
+  width: 100%;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+}
+
+.btn-gold:hover { background: var(--gold2); transform: translateY(-1px); }
+.btn-gold:active { transform: scale(0.98); }
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--gold);
+  color: var(--gold);
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  font-weight: 500;
+}
+
+.input-field {
+  background: var(--bg3);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  padding: 14px 16px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.input-field:focus { border-color: var(--gold); }
+.input-field::placeholder { color: var(--text2); }
+
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.badge {
+  background: var(--gold);
+  color: #000;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 2px 8px;
+}
+
+.badge-green { background: var(--green); color: #fff; }
+.badge-red { background: var(--red); color: #fff; }
+.badge-purple { background: var(--purple); color: #fff; }
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0 20px;
+  z-index: 100;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  color: var(--text2);
+  font-size: 10px;
+  padding: 4px 16px;
+}
+
+.nav-item.active { color: var(--gold); }
+.nav-item span { font-size: 22px; }
+
+.screen { padding-bottom: 80px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header h2 { font-size: 18px; font-weight: 600; }
+
+.star { color: #FFD700; }
+
+.status-pill {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-Pending { background: #332B00; color: #FFA500; }
+.status-Confirmed { background: #0D2B0D; color: #2EA043; }
+.status-Preparing { background: #1A0D2B; color: #A855F7; }
+.status-Delivering, .status-Out\ for\ Delivery { background: #0D1F33; color: #3B82F6; }
+.status-Delivered { background: #0D2B0D; color: #2EA043; }
+.status-Cancelled { background: #2B0D0D; color: #F85149; }
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text2);
+}
+
+.empty-state .emoji { font-size: 60px; margin-bottom: 16px; }
+.empty-state h3 { color: var(--text); margin-bottom: 8px; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
